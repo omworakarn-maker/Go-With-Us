@@ -113,8 +113,7 @@ Go-With-Us/
 ├── web-frontend/      React, TypeScript, Vite, Framer Motion, PWA/Capacitor
 ├── native-ios/        SwiftUI / MVVM สำหรับ iOS 17+
 ├── native-ios26/      SwiftUI รุ่น iOS 26+ และ Xcode project
-├── branding/          โลโก้ต้นฉบับ ไอคอน และเลเยอร์ splash
-└── reports/           รายงานและภาพประกอบ
+└── branding/          โลโก้ต้นฉบับ ไอคอน และเลเยอร์ splash
 ```
 
 Clients เรียก Express REST API เพื่ออ่าน/เขียนข้อมูลใน PostgreSQL ผ่าน Prisma
