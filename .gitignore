@@ -24,7 +24,6 @@ out
 # Environment Variables (IMPORTANT: Never commit secret keys)
 .env
 .env.*
-.env.example
 *.local
 
 # Vercel
@@ -78,4 +77,5 @@ go-with-us-backend/serviceAccountKey.json
 go-with-us-backend/prisma/dev.db
 .env*.local
 .env*
+!.env.example
 
