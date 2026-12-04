@@ -65,43 +65,17 @@ GoWithUs/
 
 ### Setup Instructions
 
-#### 1. Create Xcode Project
+ติดตั้ง XcodeGen แล้วเริ่มจากโฟลเดอร์หลักของ repo
 
 ```bash
-# Open Xcode
-# File > New > Project
-# Choose "iOS" > "App"
-# Product Name: GoWithUs
-# Organization Identifier: com.gowithus
-# Interface: SwiftUI
-# Language: Swift
+cd native-ios
+xcodegen generate
+open GoWithUs.xcodeproj
 ```
 
-#### 2. Add Source Files
+ตั้ง `baseURL` ใน [APIService.swift](GoWithUs/Services/APIService.swift) ให้ชี้ backend ของคุณ เลือก scheme และ Simulator หรือ iPhone ใน Xcode แล้วกด Run สำหรับเครื่องจริงให้เลือก Signing Team และ Bundle Identifier ของคุณ
 
-1. Delete the default `ContentView.swift` and `GoWithUsApp.swift` that Xcode creates
-2. Drag and drop all folders from `native-ios/GoWithUs/` into your Xcode project
-3. Make sure "Copy items if needed" is checked
-4. Select "Create groups" for folders
-
-#### 3. Configure Info.plist
-
-Replace the default `Info.plist` with the one in `Resources/Info.plist`
-
-#### 4. Update API Base URL
-
-In `Services/APIService.swift`, update the `baseURL`:
-
-```swift
-private let baseURL = "YOUR_BACKEND_URL/api"
-// Example: "https://your-app.vercel.app/api"
-// Or for local: "http://localhost:3000/api"
-```
-
-#### 5. Build and Run
-
-1. Select a simulator (iPhone 15 recommended)
-2. Press `Cmd + R` to build and run
+ดูวิธีรัน backend เลือก URL สำหรับแต่ละอุปกรณ์ และแก้ปัญหาการเชื่อมต่อใน [คู่มือหลัก](../README.md#getting-started)
 
 ## 🔧 Configuration
 
