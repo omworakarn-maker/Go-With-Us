@@ -11,7 +11,6 @@
   </p>
   <p>
     <a href="#features">ฟีเจอร์</a> ·
-    <a href="#screenshots">ภาพหน้าจอ</a> ·
     <a href="#getting-started">เริ่มต้นใช้งาน</a> ·
     <a href="#using-the-app">วิธีใช้แอปและแอดมิน</a> ·
     <a href="#deployment">Deploy</a> ·
@@ -106,15 +105,6 @@ README นี้อธิบายโค้ดใน repository ณ **12 พฤ�
 
 ดูขั้นตอนเข้าหน้าจัดการโปรโมชันใน [Admin Console](#admin-console)
 
-<a id="screenshots"></a>
-## ภาพหน้าจอ
-
-ภาพหน้าจอแอป Native iOS จาก iPhone 18 Pro Simulator (iOS 27.2) อัปเดตวันที่ 16 พฤศจิกายน 2569 แสดง TabBar ของ Apple พร้อมปุ่มสร้างทริปแยกด้านขวา
-
-| หน้าแรก | รายละเอียดทริป | สร้างทริป | โปรไฟล์ |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/ios/home.png" width="190" alt="หน้าแรกและทริปแนะนำ พร้อม TabBar ของ Apple" /> | <img src="docs/screenshots/ios/trip-details.png" width="190" alt="รายละเอียดทริปและคะแนนความเข้ากันแยกตามปัจจัย" /> | <img src="docs/screenshots/ios/create-trip.png" width="190" alt="สร้างทริปใหม่ ขั้นตอนข้อมูลทริป" /> | <img src="docs/screenshots/ios/profile.png" width="190" alt="โปรไฟล์ สไตล์การเที่ยว และทริปที่เข้าร่วม" /> |
-
 ## โครงสร้างและเทคโนโลยี
 
 ```text
@@ -124,8 +114,6 @@ Go-With-Us/
 ├── native-ios/        SwiftUI / MVVM สำหรับ iOS 17+
 ├── native-ios26/      SwiftUI รุ่น iOS 26+ และ Xcode project
 ├── branding/          โลโก้ต้นฉบับ ไอคอน และเลเยอร์ splash
-├── docs/              เอกสารระบบและคู่มือฟีเจอร์
-├── scripts/           สคริปต์พัฒนาและงานเอกสาร
 └── reports/           รายงานและภาพประกอบ
 ```
 
